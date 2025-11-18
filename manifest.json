@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Update Branch Alert",
+  "version": "1.0",
+  "description": "Adds a confirmation alert before updating branches on GitHub PRs",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/pull/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
